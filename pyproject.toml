@@ -1,0 +1,12 @@
+[project]
+name = "dependabot-mako-grouped-poc"
+version = "0.1.0"
+description = "Minimal Poetry project pinning Mako 1.3.11 with a grouped security-updates Dependabot config, demonstrating that Dependabot's pip grouped security-update path silently drops advisories whose dependency-name casing differs from the PEP 503-normalized lockfile entry."
+requires-python = ">=3.10,<4.0"
+dependencies = [
+    "mako==1.3.11",
+]
+
+[build-system]
+requires = ["poetry-core>=2.0.0"]
+build-backend = "poetry.core.masonry.api"

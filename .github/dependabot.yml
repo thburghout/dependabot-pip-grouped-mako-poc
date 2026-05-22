@@ -1,0 +1,16 @@
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "daily"
+    # Version updates disabled; security updates ignore this limit.
+    open-pull-requests-limit: 0
+    # Grouped security updates with a catch-all pattern. This routes the
+    # pip updater through the "Starting grouped update job" code path,
+    # where the bug demonstrated by this repo lives.
+    groups:
+      pip-grouped-security:
+        applies-to: security-updates
+        patterns:
+          - "*"
